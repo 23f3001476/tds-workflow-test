@@ -1,0 +1,15 @@
+name: CI  # This is your workflow's display name
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:  # Lets you manually trigger it for testing
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      - name: Success step
+        run: echo "All good!"  # This always passes
